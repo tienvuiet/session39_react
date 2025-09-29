@@ -1,0 +1,15 @@
+{
+    "products":[    
+        {
+            "id":1,
+            "name":"IPhone 13",
+            "image":""
+        },
+        {
+            "id":2,
+            "name":"IPhone 14 promax",
+            "image":""
+        }
+
+    ]
+}
